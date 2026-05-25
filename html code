@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Portfolio Resume</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(10,10,30,0.7);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 50px;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle at top, #1e3a8a, #050816);
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 70px;   /* BIG FONT */
+  font-weight: 800;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  font-size: 22px;
+  margin-top: 15px;
+  color: #cbd5e1;
+}
+
+.btn {
+  margin-top: 25px;
+  padding: 14px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #2563eb, #38bdf8);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* SECTIONS */
+section {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* CARDS */
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 260px;
+  padding: 25px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 18px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.05);
+  background: rgba(56,189,248,0.15);
+}
+
+/* ABOUT TEXT */
+.about-text {
+  max-width: 800px;
+  margin: auto;
+  font-size: 20px;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* SKILLS */
+.skill {
+  width: 60%;
+  margin: auto;
+  text-align: left;
+}
+
+.bar {
+  background: #111827;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  height: 12px;
+}
+
+.fill {
+  height: 12px;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  border-radius: 20px;
+}
+
+/* CONTACT */
+input, textarea {
+  width: 60%;
+  padding: 15px;
+  margin: 10px;
+  background: #111827;
+  border: 1px solid #374151;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+/* FLOAT EFFECT */
+.glow {
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  background: #38bdf8;
+  filter: blur(150px);
+  opacity: 0.15;
+  top: 20%;
+  left: 10%;
+  z-index: -1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">🚀 DEV PORTFOLIO</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#cert">Certificates</a>
+    <a href="#portfolio">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>Creative Developer</h1>
+  <h1>Sonali Shrikhande</h1>
+  <p>I design modern websites, landing pages & UI systems</p>
+  <button class="btn" onclick="goAbout()">Explore My Work</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about-text">
+    I am a creative web developer specialized in building modern,
+    responsive and visually attractive websites using HTML, CSS, JavaScript
+    and UI frameworks. I focus on clean design and user experience.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skill">
+    <p>HTML</p>
+    <div class="bar"><div class="fill" style="width:95%"></div></div>
+
+    <p>CSS</p>
+    <div class="bar"><div class="fill" style="width:90%"></div></div>
+
+    <p>JavaScript</p>
+    <div class="bar"><div class="fill" style="width:85%"></div></div>
+
+    <p>UI Design</p>
+    <div class="bar"><div class="fill" style="width:80%"></div></div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="cert">
+  <h2>Certificates</h2>
+
+  <div class="grid">
+    <div class="card">🎓 HTML Expert</div>
+    <div class="card">🎓 CSS Advanced</div>
+    <div class="card">🎓 JavaScript Master</div>
+    <div class="card">🎓 UI/UX Design</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="portfolio">
+  <h2>Projects</h2>
+
+  <div class="grid">
+    <div class="card">🌐 Landing Page</div>
+    <div class="card">📄 Resume Builder</div>
+    <div class="card">💼 Portfolio Website</div>
+    <div class="card">🤖 AI Chat UI</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <input placeholder="Sonali Shrikhande"><br>
+  <input placeholder="sonalishrikhande49@gmail.com"><br>
+  <input placeholder="9699346557"><br>
+  <textarea placeholder="Message"></textarea><br>
+
+  <button class="btn" onclick="sendMsg()">Send Message</button>
+
+  <p id="msg"></p>
+</section>
+
+<script>
+function goAbout() {
+  document.getElementById("about").scrollIntoView({behavior:"smooth"});
+}
+
+function sendMsg() {
+  document.getElementById("msg").innerText =
+    "✅ Message sent successfully!";
+}
+</script>
+
+</body>
+</html>
